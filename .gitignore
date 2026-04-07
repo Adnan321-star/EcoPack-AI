@@ -1,0 +1,49 @@
+# Virtual Environment
+venv/
+env/
+.venv/
+
+# Environment variables (has passwords!)
+.env
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pycache
+
+# ML Model files (too large for GitHub)
+ml_models/
+*.pkl
+*.joblib
+*.zip
+
+# Database files
+*.sqlite
+*.db
+instance/
+
+# VS Code settings
+.vscode/
+
+# Windows files
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+
+# Test files
+.pytest_cache/
+htmlcov/
+.coverage
